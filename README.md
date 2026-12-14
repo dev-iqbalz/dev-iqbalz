@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=8B5CF6&center=true&vCenter=true&width=820&lines=Hey%2C+I%27m+Zain+Iqbal;First-year+Software+Engineering+student;Building+my+own+programming+language+in+Rust;Ask+me+about+homelabs+%26+local+AI" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=8B5CF6&center=true&vCenter=true&width=820&lines=Hi%2C+I%27m+Zain+Iqbal;Aspiring+FAANG+Software+Engineer" alt="Typing intro" />
 
 <br/>
 
