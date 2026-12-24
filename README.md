@@ -18,7 +18,6 @@ let zain = Developer {
     role:         "First-year Software Engineering student",
     building:     &["Idarah & CampusOS: school management systems",
                     "Kuro: my own programming language, written in Rust"],
-    learning:     &["Java", "Python", "Rust", "Web Dev"],
     ask_me_about: &["Java", "Python", "school systems", "AI engineering", "homelabs"],
     open_to:      "collaborating on Idarah, or building something together",
 };
@@ -41,7 +40,7 @@ let zain = Developer {
 
 <p align="left">
   <b>Languages</b><br/>
-  <img src="https://skillicons.dev/icons?i=java,py,rust,js,html,css,php" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=java,py,ts,js" alt="Languages" />
 </p>
 
 <p align="left">
